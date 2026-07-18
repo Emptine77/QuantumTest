@@ -10,7 +10,7 @@ import argparse
 from pathlib import Path
 
 
-def preprocess_image(image_path: str, target_size: tuple = (640, 640)):
+def preprocess_image(image_path: str, target_size: tuple = (1080, 1080)):
     """Чтение сырых гео-данных через rasterio и подготовка тензора."""
     with rasterio.open(image_path) as src:
         img = reshape_as_image(src.read())
@@ -19,28 +19,30 @@ def preprocess_image(image_path: str, target_size: tuple = (640, 640)):
         img = cv2.normalize(img, None, 0, 255, cv2.NORM_MINMAX, dtype=cv2.CV_8U)
         
     if len(img.shape) >= 3:
-        img_gray = cv2.cvtColor(img[:, :, :3], cv2.COLOR_RGB2GRAY)
+        img_rgb = img[:, :, :3]
+        img_gray = cv2.cvtColor(img_rgb, cv2.COLOR_RGB2GRAY)
     else:
+        img_rgb = cv2.cvtColor(img, cv2.COLOR_GRAY2RGB)
         img_gray = img
         
     orig_h, orig_w = img_gray.shape[:2] 
     img_resized = cv2.resize(img_gray, target_size, interpolation=cv2.INTER_LINEAR)
+    
     tensor = K.image_to_tensor(img_resized, keepdim=False).float() / 255.0
     
-    return tensor, img_gray, (orig_w, orig_h)
+    return tensor, img_rgb, (orig_w, orig_h)
 
 def draw_matches_plt(img1, img2, kpts1, kpts2, inliers):
-    """Отрисовка совпадений через Matplotlib."""
+    """Отрисовка совпадений через Matplotlib в цвете."""
     h1, w1 = img1.shape[:2]
     h2, w2 = img2.shape[:2]
     
-    canvas = np.zeros((max(h1, h2), w1 + w2), dtype=np.uint8)
+    canvas = np.zeros((max(h1, h2), w1 + w2, 3), dtype=np.uint8)
     canvas[:h1, :w1] = img1
     canvas[:h2, w1:w1+w2] = img2
-    canvas_rgb = cv2.cvtColor(canvas, cv2.COLOR_GRAY2RGB)
     
     plt.figure(figsize=(20, 10))
-    plt.imshow(canvas_rgb)
+    plt.imshow(canvas)
     plt.axis("off")
 
     pt1_x, pt1_y = kpts1[:, 0], kpts1[:, 1]
@@ -68,7 +70,7 @@ def match_images(img1_path: str, img2_path: str):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"\n[INFO] Запуск инференса на устройстве: {device}")
     
-    target_size = (640, 640)
+    target_size = (1080, 1080)
     
     t1, img1_orig, orig_size1 = preprocess_image(img1_path, target_size)
     t2, img2_orig, orig_size2 = preprocess_image(img2_path, target_size)
