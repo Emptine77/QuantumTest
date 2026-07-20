@@ -85,7 +85,7 @@ Sentinel-2 L1C acquisitions all seasons, from the Quantum team project *https://
 a Python script** (`src/convert_to_jpg.py`): every raw product is loaded
 through the _same_ preprocessing as the matcher (2–98% percentile
 stretch), saved as a compact `.jpg` (e.g. `summer_tile.jpg`,
-`winter_tile.jpg`).
+`winter_tile.jpg`).If you want to download the dataset on which this project was specifically tested - you can follow this link: https://huggingface.co/datasets/Empt1ne77/sentiel_project
 
 ```bash
 python src/convert_to_jpg.py --in_dir data/raw --out_dir data/jpg
