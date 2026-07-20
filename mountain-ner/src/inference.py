@@ -1,6 +1,5 @@
 """
 inference.py
-============
 Loads the fine-tuned mountain-NER model and extracts mountain names from
 raw text (no pre-tokenization required from the user).
 
@@ -10,14 +9,6 @@ Two usage modes:
   2. Library:  from inference import MountainNER
                ner = MountainNER("models/mountain-ner-bert/final")
                ner.extract("...")
-
-Implementation notes (why not just pipeline(...)?):
-We use HF's `pipeline` with aggregation_strategy="first". This groups
-subword predictions back into whole-word entities and resolves label
-conflicts inside a word by taking the FIRST subword's label — mirroring
-exactly how we trained. Using a
-mismatched aggregation strategy vs. training-time alignment is a classic
-source of degraded inference quality.
 """
 
 import argparse
