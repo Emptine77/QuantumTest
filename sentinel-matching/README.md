@@ -1,3 +1,4 @@
+
 # Task 2 — Sentinel-2 Cross-Season Image Matching
 
 Keypoint matching for Sentinel-2 satellite images acquired in **different
@@ -16,8 +17,9 @@ verification settings before fixing the final algorithm:
 | **LoFTR** (chosen)     | 5127    | **3363** | **65.6%**    |
 | SuperPoint + SuperGlue | 2463    | 1242     | 50.4%        |
 
-![alt text](image.png)
-![alt text](image-2.png)
+<img width="1512" height="809" alt="image" src="https://github.com/user-attachments/assets/1713698b-9290-46fc-90e2-326f3b3d4c3d" />
+
+<img width="2866" height="1458" alt="image-2" src="https://github.com/user-attachments/assets/4b8ccf7d-03d2-4c32-a6fd-6ae21b617caf" />
 
 LoFTR produced ~2.7× more verified inliers on the hard cross-season case. And, even more important - LoFTR results is more interpretable and clean.
 
@@ -130,7 +132,7 @@ result: with naive same-index tiling, that pair would have returned
 near-zero matches and looked like a matcher failure rather than a
 data-geometry property.
 
-![alt text](image-3.png)
+<img width="2944" height="1494" alt="image-3" src="https://github.com/user-attachments/assets/ec996766-cd53-49d2-bad2-f930031fd5d9" />
 
 ## Memory consumption vs. processing resolution
 
@@ -157,12 +159,13 @@ drawing canvas is capped (`max_vis_width=2500`), adding ~20–30 MB.
 
 **Case A — Same tile, summer vs winter (full overlap).**
 
-![alt text](image-4.png)
+<img width="2993" height="1598" alt="image-4" src="https://github.com/user-attachments/assets/94714e87-455b-41bb-890d-e6cd30b8dc63" />
 
 **Case B — Adjacent orbits, partial overlap.**
 
-![alt text](image-6.png)
+<img width="2985" height="1590" alt="image-6" src="https://github.com/user-attachments/assets/6dba6336-ff90-47e2-a656-c994b5ad50a5" />
 
 **Case C — Heavily clouded (> 60%) vs clear.**
 
-![alt text](image-5.png)
+
+<img width="2983" height="1596" alt="image-5" src="https://github.com/user-attachments/assets/8f5d8e0e-06f2-431f-b656-6c95bcb8804d" />
