@@ -1,33 +1,3 @@
-"""
-generate_dataset.py
-===================
-Generates a synthetic, labeled dataset for Named Entity Recognition (NER)
-of mountain names using template-based generation.
-
-Why synthetic generation?
--------------------------
-There is no large public "mountain NER" dataset. The standard practical
-approach (also recommended in the task: "Look into possibilities of ChatGPT
-for dataset generation") is to generate sentences programmatically or with
-an LLM, inserting known mountain names into diverse sentence templates.
-
-Labeling scheme: BIO (a.k.a. IOB2)
-----------------------------------
-    B-MOUNTAIN : first token of a mountain name
-    I-MOUNTAIN : subsequent tokens of the same mountain name
-    O          : any other token
-
-Example:
-    "We climbed Mont Blanc last summer"
-     O    O      B-MOUNTAIN I-MOUNTAIN O   O
-
-Output format: JSON lines + CoNLL, split into train/val/test.
-Each JSON record: {"tokens": [...], "ner_tags": [...]}
-
-Usage:
-    python src/generate_dataset.py --n_positive 1800 --n_negative 600 --out_dir data
-"""
-
 import argparse
 import json
 import random
