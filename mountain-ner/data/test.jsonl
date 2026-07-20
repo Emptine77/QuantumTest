@@ -1,0 +1,129 @@
+{"tokens": ["Clingmans", "Dome", "attracts", "thousands", "of", "tourists", "every", "single", "year", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Both", "Ama", "Dablam", "and", "Ojos", "del", "Salado", "are", "on", "my", "bucket", "list", "."], "ner_tags": ["O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["They", "got", "engaged", "at", "the", "foot", "of", "Denali", "during", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Geologists", "have", "studied", "the", "volcanic", "history", "of", "Half", "Dome", "for", "decades", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Clingmans", "Dome", "and", "Snowdon", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["She", "dreams", "of", "standing", "on", "top", "of", "Ras", "Dashen", "one", "day", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["We", "camped", "at", "4", ",", "000", "meters", "on", "the", "slopes", "of", "Denali", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["Ismoil", "Somoni", "Peak", "towers", "over", "the", "surrounding", "valleys", "at", "dawn", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "view", "from", "the", "summit", "of", "Table", "Mountain", "was", "absolutely", "breathtaking", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["Melting", "snow", "from", "Dufourspitze", "feeds", "several", "major", "rivers", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "flight", "offered", "a", "stunning", "aerial", "view", "of", "Ras", "Dashen", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Denali", "is", "taller", "than", "Popocatepetl", "by", "several", "hundred", "meters", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Our", "expedition", "to", "Clingmans", "Dome", "was", "delayed", "by", "heavy", "snowfall", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "trail", "up", "Dufourspitze", "is", "closed", "during", "the", "winter", "months", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Kangchenjunga", "and", "Iztaccihuatl", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["We", "camped", "at", "4", ",", "000", "meters", "on", "the", "slopes", "of", "Shishapangma", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Piz", "Bernina", "and", "Half", "Dome", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Is", "Dom", "harder", "to", "climb", "than", "Mount", "Stanley", "?"], "ner_tags": ["O", "B-MOUNTAIN", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["After", "summiting", "Jungfrau", ",", "the", "team", "set", "their", "sights", "on", "Mount", "Kinabalu", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["She", "dreams", "of", "standing", "on", "top", "of", "Half", "Dome", "one", "day", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Denali", "and", "Mount", "Damavand", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Dufourspitze", "is", "one", "of", "the", "most", "dangerous", "peaks", "for", "inexperienced", "climbers", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "glaciers", "on", "Denali", "are", "retreating", "due", "to", "climate", "change", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "glaciers", "on", "Shishapangma", "are", "retreating", "due", "to", "climate", "change", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Last", "summer", "we", "finally", "climbed", "Jungfrau", "after", "two", "years", "of", "preparation", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "cable", "car", "takes", "visitors", "halfway", "up", "Ama", "Dablam", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["They", "got", "engaged", "at", "the", "foot", "of", "Kangchenjunga", "during", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "weather", "on", "Ras", "Dashen", "can", "change", "dramatically", "within", "minutes", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Is", "Dom", "harder", "to", "climb", "than", "Mount", "Katahdin", "?"], "ner_tags": ["O", "B-MOUNTAIN", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Both", "Shishapangma", "and", "Cotopaxi", "are", "on", "my", "bucket", "list", "."], "ner_tags": ["O", "B-MOUNTAIN", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["After", "summiting", "Ama", "Dablam", ",", "the", "team", "set", "their", "sights", "on", "Popocatepetl", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Table", "Mountain", "and", "Dhaulagiri", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["Photographers", "gather", "every", "morning", "to", "capture", "Ras", "Dashen", "at", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Photographers", "gather", "every", "morning", "to", "capture", "Denali", "at", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Hikers", "usually", "reach", "the", "base", "camp", "of", "Ras", "Dashen", "in", "about", "five", "days", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Kazbek", "is", "taller", "than", "Kangchenjunga", "by", "several", "hundred", "meters", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Melting", "snow", "from", "Clingmans", "Dome", "feeds", "several", "major", "rivers", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Ismoil", "Somoni", "Peak", "and", "Mount", "Katahdin", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["In", "1953", ",", "the", "first", "successful", "ascent", "of", "Ismoil", "Somoni", "Peak", "made", "headlines", "worldwide", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["Hikers", "usually", "reach", "the", "base", "camp", "of", "Kangchenjunga", "in", "about", "five", "days", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "trail", "up", "Table", "Mountain", "is", "closed", "during", "the", "winter", "months", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "flight", "offered", "a", "stunning", "aerial", "view", "of", "Clingmans", "Dome", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["After", "summiting", "Ojos", "del", "Salado", ",", "the", "team", "set", "their", "sights", "on", "Shishapangma", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["After", "summiting", "Shishapangma", ",", "the", "team", "set", "their", "sights", "on", "Mount", "Whitney", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["The", "trail", "up", "Half", "Dome", "is", "closed", "during", "the", "winter", "months", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Table", "Mountain", "and", "Gerlachovsky", "stit", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["The", "north", "face", "of", "Denali", "has", "claimed", "many", "lives", "over", "the", "decades", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Is", "Table", "Mountain", "harder", "to", "climb", "than", "Vinson", "Massif", "?"], "ner_tags": ["O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Denali", "attracts", "thousands", "of", "tourists", "every", "single", "year", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["My", "grandfather", "told", "me", "stories", "about", "his", "trek", "near", "Ras", "Dashen", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Rescue", "teams", "were", "dispatched", "to", "Dom", "after", "the", "avalanche", "warning", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["She", "dreams", "of", "standing", "on", "top", "of", "Ismoil", "Somoni", "Peak", "one", "day", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Photographers", "gather", "every", "morning", "to", "capture", "Shishapangma", "at", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "documentary", "about", "Ismoil", "Somoni", "Peak", "won", "several", "international", "awards", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "glaciers", "on", "Table", "Mountain", "are", "retreating", "due", "to", "climate", "change", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "documentary", "about", "Half", "Dome", "won", "several", "international", "awards", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "cable", "car", "takes", "visitors", "halfway", "up", "Shishapangma", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["The", "view", "from", "the", "summit", "of", "Half", "Dome", "was", "absolutely", "breathtaking", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["The", "national", "park", "surrounding", "Dufourspitze", "is", "home", "to", "rare", "wildlife", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["My", "grandfather", "told", "me", "stories", "about", "his", "trek", "near", "Clingmans", "Dome", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Table", "Mountain", "towers", "over", "the", "surrounding", "valleys", "at", "dawn", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["She", "dreams", "of", "standing", "on", "top", "of", "Clingmans", "Dome", "one", "day", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Both", "Mount", "Rainier", "and", "Clingmans", "Dome", "are", "on", "my", "bucket", "list", "."], "ner_tags": ["O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Yu", "Shan", "and", "Ismoil", "Somoni", "Peak", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["The", "north", "face", "of", "Dufourspitze", "has", "claimed", "many", "lives", "over", "the", "decades", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "weather", "on", "Dufourspitze", "can", "change", "dramatically", "within", "minutes", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "trail", "up", "Shishapangma", "is", "closed", "during", "the", "winter", "months", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Chimborazo", "is", "taller", "than", "Ama", "Dablam", "by", "several", "hundred", "meters", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Ismoil", "Somoni", "Peak", "is", "one", "of", "the", "most", "dangerous", "peaks", "for", "inexperienced", "climbers", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "trail", "up", "Ras", "Dashen", "is", "closed", "during", "the", "winter", "months", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Is", "Dufourspitze", "harder", "to", "climb", "than", "Mount", "Taranaki", "?"], "ner_tags": ["O", "B-MOUNTAIN", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["An", "earthquake", "triggered", "rockfalls", "on", "the", "slopes", "of", "Jungfrau", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["Last", "summer", "we", "finally", "climbed", "Clingmans", "Dome", "after", "two", "years", "of", "preparation", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["After", "summiting", "Zugspitze", ",", "the", "team", "set", "their", "sights", "on", "Dufourspitze", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["From", "our", "hotel", "window", "we", "could", "see", "Ras", "Dashen", "covered", "in", "fresh", "snow", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Last", "summer", "we", "finally", "climbed", "Shishapangma", "after", "two", "years", "of", "preparation", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Rescue", "teams", "were", "dispatched", "to", "Kangchenjunga", "after", "the", "avalanche", "warning", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["We", "camped", "at", "4", ",", "000", "meters", "on", "the", "slopes", "of", "Ama", "Dablam", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["She", "dreams", "of", "standing", "on", "top", "of", "Dufourspitze", "one", "day", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "documentary", "about", "Shishapangma", "won", "several", "international", "awards", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["After", "summiting", "Hallasan", ",", "the", "team", "set", "their", "sights", "on", "Kangchenjunga", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["Dufourspitze", "attracts", "thousands", "of", "tourists", "every", "single", "year", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "route", "traverses", "between", "Grand", "Teton", "and", "Kangchenjunga", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["They", "got", "engaged", "at", "the", "foot", "of", "Half", "Dome", "during", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Our", "expedition", "to", "Dom", "was", "delayed", "by", "heavy", "snowfall", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "glaciers", "on", "Dufourspitze", "are", "retreating", "due", "to", "climate", "change", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Denali", "towers", "over", "the", "surrounding", "valleys", "at", "dawn", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["We", "camped", "at", "4", ",", "000", "meters", "on", "the", "slopes", "of", "Dufourspitze", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["After", "summiting", "Orizaba", ",", "the", "team", "set", "their", "sights", "on", "Denali", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["The", "indigenous", "people", "consider", "Denali", "a", "sacred", "place", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["Kangchenjunga", "towers", "over", "the", "surrounding", "valleys", "at", "dawn", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Both", "Gerlachovsky", "stit", "and", "Ismoil", "Somoni", "Peak", "are", "on", "my", "bucket", "list", "."], "ner_tags": ["O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Our", "expedition", "to", "Denali", "was", "delayed", "by", "heavy", "snowfall", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["We", "camped", "at", "4", ",", "000", "meters", "on", "the", "slopes", "of", "Clingmans", "Dome", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["The", "weather", "on", "Clingmans", "Dome", "can", "change", "dramatically", "within", "minutes", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["From", "our", "hotel", "window", "we", "could", "see", "Table", "Mountain", "covered", "in", "fresh", "snow", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["After", "summiting", "Jungfrau", ",", "the", "team", "set", "their", "sights", "on", "Kilimanjaro", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O"]}
+{"tokens": ["Is", "Kazbek", "harder", "to", "climb", "than", "Ras", "Dashen", "?"], "ner_tags": ["O", "B-MOUNTAIN", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Both", "Mont", "Blanc", "and", "Jungfrau", "are", "on", "my", "bucket", "list", "."], "ner_tags": ["O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Denali", "is", "one", "of", "the", "most", "dangerous", "peaks", "for", "inexperienced", "climbers", "."], "ner_tags": ["B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["They", "got", "engaged", "at", "the", "foot", "of", "Dom", "during", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "indigenous", "people", "consider", "Shishapangma", "a", "sacred", "place", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["The", "weather", "on", "Jungfrau", "can", "change", "dramatically", "within", "minutes", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "trail", "up", "Denali", "is", "closed", "during", "the", "winter", "months", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["They", "got", "engaged", "at", "the", "foot", "of", "Ama", "Dablam", "during", "sunrise", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["A", "new", "route", "to", "the", "summit", "of", "Half", "Dome", "was", "opened", "last", "spring", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "weather", "on", "Table", "Mountain", "can", "change", "dramatically", "within", "minutes", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Last", "summer", "we", "finally", "climbed", "Dufourspitze", "after", "two", "years", "of", "preparation", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["A", "new", "route", "to", "the", "summit", "of", "Jungfrau", "was", "opened", "last", "spring", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["From", "our", "hotel", "window", "we", "could", "see", "Kangchenjunga", "covered", "in", "fresh", "snow", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["An", "earthquake", "triggered", "rockfalls", "on", "the", "slopes", "of", "Ama", "Dablam", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["The", "indigenous", "people", "consider", "Jungfrau", "a", "sacred", "place", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["The", "documentary", "about", "Ras", "Dashen", "won", "several", "international", "awards", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Geologists", "have", "studied", "the", "volcanic", "history", "of", "Dufourspitze", "for", "decades", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["Melting", "snow", "from", "Table", "Mountain", "feeds", "several", "major", "rivers", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "national", "park", "surrounding", "Table", "Mountain", "is", "home", "to", "rare", "wildlife", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["In", "1953", ",", "the", "first", "successful", "ascent", "of", "Clingmans", "Dome", "made", "headlines", "worldwide", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O"]}
+{"tokens": ["Ama", "Dablam", "attracts", "thousands", "of", "tourists", "every", "single", "year", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Mount", "Taranaki", "is", "taller", "than", "Dufourspitze", "by", "several", "hundred", "meters", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "cable", "car", "takes", "visitors", "halfway", "up", "Ismoil", "Somoni", "Peak", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["The", "national", "park", "surrounding", "Ras", "Dashen", "is", "home", "to", "rare", "wildlife", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["Geologists", "have", "studied", "the", "volcanic", "history", "of", "Clingmans", "Dome", "for", "decades", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O"]}
+{"tokens": ["The", "north", "face", "of", "Dom", "has", "claimed", "many", "lives", "over", "the", "decades", "."], "ner_tags": ["O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}
+{"tokens": ["The", "documentary", "about", "Clingmans", "Dome", "won", "several", "international", "awards", "."], "ner_tags": ["O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Rescue", "teams", "were", "dispatched", "to", "Ismoil", "Somoni", "Peak", "after", "the", "avalanche", "warning", "."], "ner_tags": ["O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["Hikers", "usually", "reach", "the", "base", "camp", "of", "Shishapangma", "in", "about", "five", "days", "."], "ner_tags": ["O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O"]}
+{"tokens": ["After", "summiting", "Orizaba", ",", "the", "team", "set", "their", "sights", "on", "Ras", "Dashen", "."], "ner_tags": ["O", "O", "B-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Is", "Table", "Mountain", "harder", "to", "climb", "than", "Mount", "Erebus", "?"], "ner_tags": ["O", "B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "B-MOUNTAIN", "I-MOUNTAIN", "O"]}
+{"tokens": ["Half", "Dome", "towers", "over", "the", "surrounding", "valleys", "at", "dawn", "."], "ner_tags": ["B-MOUNTAIN", "I-MOUNTAIN", "O", "O", "O", "O", "O", "O", "O", "O"]}

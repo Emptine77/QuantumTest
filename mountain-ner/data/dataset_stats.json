@@ -1,0 +1,23 @@
+{
+  "total": 2400,
+  "train": 1920,
+  "val": 351,
+  "test": 129,
+  "unseen_entities_in_val_test": [
+    "Ama Dablam",
+    "Denali",
+    "Dom",
+    "Dufourspitze",
+    "Ismoil Somoni Peak",
+    "Jungfrau",
+    "Kangchenjunga",
+    "Ras Dashen",
+    "Shishapangma",
+    "Table Mountain"
+  ],
+  "label_scheme": [
+    "O",
+    "B-MOUNTAIN",
+    "I-MOUNTAIN"
+  ]
+}
